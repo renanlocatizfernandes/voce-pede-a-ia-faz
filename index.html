@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Você pede, a IA faz</title>
+<meta name="description" content="Um joguinho que muda a cada rodada. O público pede e vota, a IA faz.">
+<style>
+:root{--papel:#ffd83d;--tinta:#1b1b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:18px/1.5 ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,sans-serif}
+main{max-width:832px;margin:auto;padding:24px 16px 64px}
+h1{font-size:clamp(32px,7vw,56px);line-height:1;letter-spacing:-.03em;margin:0 0 8px}
+h2{font-size:26px;letter-spacing:-.02em;margin:48px 0 8px}
+p{margin:0 0 16px;max-width:60ch}
+#jogo{display:block;width:100%;height:auto;border:4px solid var(--tinta);touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none}
+:focus-visible{outline:4px solid #0047ff;outline-offset:3px}
+.linha{display:flex;justify-content:space-between;gap:16px;margin:8px 0 0;font-weight:700;font-variant-numeric:tabular-nums}
+a{color:inherit}
+.botao{display:inline-flex;align-items:center;min-height:56px;padding:8px 24px;background:var(--tinta);color:var(--papel);font-weight:700;text-decoration:none}
+ol{list-style:none;margin:0 0 24px;padding:0;border-top:3px solid var(--tinta)}
+li{display:flex;gap:16px;align-items:baseline;padding:12px 0;border-bottom:2px solid var(--tinta);overflow-wrap:anywhere}
+li b{min-width:4.5em;font-variant-numeric:tabular-nums}
+footer{margin-top:48px;font-size:16px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Você pede, a IA faz</h1>
+  <p>Este jogo começou sem graça de propósito. A cada rodada, o pedido mais votado entra nele.</p>
+  <canvas id="jogo" width="800" height="400" tabindex="0" role="button" aria-label="Jogo: aperte espaço ou toque para pular os blocos"></canvas>
+  <div class="linha"><span id="pontos">Pontos: 0</span><span id="recorde">Recorde: 0</span></div>
+  <p id="aviso" role="status" style="min-height:1.5em"></p>
+
+  <h2>O que entra na próxima</h2>
+  <p>Para votar, abra o pedido no GitHub e reaja com 👍.</p>
+  <ol id="pedidos"><li>Carregando os pedidos…</li></ol>
+  <a class="botao" href="https://github.com/renanlocatizfernandes/voce-pede-a-ia-faz/issues/new?template=pedido.yml">Pedir uma mudança</a>
+
+  <h2>O que já mudou</h2>
+  <ol id="historia"></ol>
+
+  <footer>Feito por <a href="https://github.com/renanlocatizfernandes">Renan Locatiz Fernandes</a> com ajuda de IA. Todo pedido é conferido por uma pessoa antes de entrar. <a href="https://github.com/renanlocatizfernandes/voce-pede-a-ia-faz/blob/main/REGRAS.md">Regras</a>.</footer>
+</main>
+<script type="module" src="jogo.js"></script>
+</body>
+</html>

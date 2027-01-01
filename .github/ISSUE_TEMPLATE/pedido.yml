@@ -1,0 +1,22 @@
+name: Pedir uma mudança
+description: Uma ideia para a próxima rodada do jogo
+title: "Quero que "
+labels: ["pedido"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que muda no jogo?
+      description: Uma mudança por pedido. Quanto mais simples, maior a chance.
+      placeholder: O quadrado vira um pão de queijo.
+    validations:
+      required: true
+  - type: checkboxes
+    id: regras
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Procurei e ninguém pediu isso ainda. Se já pediram, prefiro votar com 👍.
+          required: true
+        - label: Não usa personagem, música ou imagem de outra pessoa ou empresa.
+          required: true

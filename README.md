@@ -30,4 +30,6 @@ Nos testes, um robô joga 50 partidas para provar que o jogo continua possível.
 
 Feito por [Renan Locatiz Fernandes](https://github.com/renanlocatizfernandes), com ajuda de IA.
 
+Licença [MIT](LICENSE): pode usar, copiar e mudar.
+
 **In English:** a tiny game that changes every round. People vote, AI writes the winning change, a human reviews it.
